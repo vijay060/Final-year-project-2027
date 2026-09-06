@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spatial-Temporal Deep Learning Framework for Synthetic Media Detection | B.Tech Major Project Review 1</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- KaTeX CSS -->
+  <link rel="stylesheet" href="node_modules/katex/dist/katex.min.css" />
+</head>
+<body class="light-theme">
+  <!-- Top Navigation & Controls Bar -->
+  <header class="app-header">
+    <div class="header-left">
+      <span class="project-badge"><i data-lucide="shield-check"></i> B.Tech Review 1</span>
+      <h1 class="header-title">Spatial-Temporal Synthetic Media Framework</h1>
+    </div>
+    
+    <div class="header-center">
+      <div class="progress-bar-container" title="Slide Progress">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+      <span class="slide-counter" id="slideCounter">Slide 1 of 12</span>
+    </div>
+
+    <div class="header-right">
+      <button class="icon-btn" id="btnNotes" title="Toggle Presenter Speaker Notes (Hotkey: N)">
+        <i data-lucide="message-square-text"></i> Speaker Notes
+      </button>
+      <button class="icon-btn" id="btnOverview" title="Slide Grid Overview (Hotkey: O)">
+        <i data-lucide="layout-grid"></i> Overview
+      </button>
+      <button class="icon-btn" id="btnFullscreen" title="Toggle Fullscreen (Hotkey: F)">
+        <i data-lucide="maximize"></i> Fullscreen
+      </button>
+      <button class="icon-btn btn-accent" id="btnPrint" title="Print or Save as PDF (Hotkey: P)">
+        <i data-lucide="printer"></i> Export PDF
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Presentation Viewport -->
+  <main class="presentation-viewport">
+    <!-- Slide Deck Wrapper -->
+    <div class="slide-deck" id="slideDeck">
+
+      <!-- SLIDE 1: Title Slide -->
+      <section class="slide active" id="slide-1" data-slide="1">
+        <div class="slide-content title-slide">
+          <div class="title-meta-badge">
+            <span class="meta-tag blue">1ST B.TECH MAJOR PROJECT REVIEW 1</span>
+            <span class="meta-tag gray">DEPT OF COMPUTER SCIENCE & ENGINEERING</span>
+          </div>
+
+          <h1 class="main-title">
+            A Spatial-Temporal Deep Learning Framework for <span class="highlight">Synthetic Media Detection</span>
+          </h1>
+          <p class="subtitle">
+            Multi-Modal AI Artifact Analysis via 2D Frequency Domain & Sequential Modeling
+          </p>
+
+          <div class="pipeline-pill-container">
+            <span class="pill-label">Core Pipeline Architecture:</span>
+            <div class="pipeline-pill"><i data-lucide="waves"></i> 2D FFT Analysis</div>
+            <span class="pill-plus">+</span>
+            <div class="pipeline-pill"><i data-lucide="layers"></i> 2D CNN Spatial Backbone</div>
+            <span class="pill-plus">+</span>
+            <div class="pipeline-pill"><i data-lucide="activity"></i> LSTM Temporal Tracker</div>
+          </div>
+
+          <div class="review-notice-banner">
+            <i data-lucide="info"></i>
+            <div>
+              <strong>Review 1 Architecture Note:</strong>
+              The end-to-end processing pipeline is structurally finalized. Specific neural network backbones (Spatial CNN, Sequence RNN, Audio Extractor) are retained as flexible <strong>[To Be Fixed / Benchmarked]</strong> placeholders for empirical performance evaluation before Review 2.
+            </div>
+          </div>
+
+          <div class="presenter-grid">
+            <div class="presenter-card">
+              <span class="card-role"><i data-lucide="users"></i> Project Team</span>
+              <ul class="team-list">
+                <li><strong>Team Lead:</strong> AI Security & Forensics Research Group</li>
+                <li><strong>Specialization:</strong> Deep Learning & Computer Vision</li>
+                <li><strong>Batch:</strong> B.Tech Final Year (2023–2027)</li>
+              </ul>
+            </div>
+
+            <div class="presenter-card">
+              <span class="card-role"><i data-lucide="award"></i> Faculty Supervision</span>
+              <ul class="team-list">
+                <li><strong>Internal Guide:</strong> Department Project Committee</li>
+                <li><strong>Review Panel:</strong> Major Project Evaluation Board</li>
+                <li><strong>Institution:</strong> School of Engineering & Technology</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: Project Abstract -->
+      <section class="slide" id="slide-2" data-slide="2">
+        <div class="slide-header">
+          <span class="slide-number">02</span>
+          <h2>Project Abstract</h2>
+          <span class="slide-category">Executive Summary</span>
+        </div>
+        <div class="slide-content grid-2col">
+          <div class="card abstract-main-card">
+            <div class="card-icon"><i data-lucide="file-text"></i></div>
+            <h3>Executive Summary</h3>
+            <p>
+              The hyper-realistic proliferation of synthetic media generated by modern Deepfake tools, GANs, and Diffusion models poses severe threats to digital forensics, public trust, and security systems. Standard spatial-domain detectors struggle when media undergoes social media compression (JPEG/H.264), which blurs spatial boundary anomalies.
+            </p>
+            <p>
+              This project presents a robust, multi-modal spatial-temporal deep learning framework engineered to expose invisible <strong>frequency-domain upsampling artifacts</strong> via 2D Fast Fourier Transform (FFT) while simultaneously tracking inter-frame temporal inconsistencies across sequential video frames.
+            </p>
+            <div class="badge-row">
+              <span class="chip chip-blue">Frequency-Domain Forensics</span>
+              <span class="chip chip-cyan">Temporal Consistency</span>
+              <span class="chip chip-purple">Multi-Modal Modular Extensibility</span>
+            </div>
+          </div>
+
+          <div class="abstract-side-column">
+            <div class="card card-highlight">
+              <h3><i data-lucide="key"></i> Core Contributions</h3>
+              <ul class="styled-list">
+                <li><strong>Dual-Branch Architecture:</strong> Combines spatial RGB feature maps with 2D FFT magnitude spectrum high-pass filtered features.</li>
+                <li><strong>Compression Invariance:</strong> Frequency log-magnitude spectrum preserves upsampling grid artifacts even after aggressive compression.</li>
+                <li><strong>Flexible Backbone Design:</strong> Modular design pattern supporting plug-and-play evaluation of EfficientNet, ResNeXt, Xception, Bi-LSTM, and Bi-GRU models.</li>
+              </ul>
+            </div>
+
+            <div class="card card-accent-left">
+              <h3><i data-lucide="target"></i> Review 1 Target Status</h3>
+              <p class="small-text">
+                Architecture topology designed, 2D FFT mathematical transform prototype implemented, and benchmarking benchmark suite initialized for candidate selection.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: Aim & Objectives -->
+      <section class="slide" id="slide-3" data-slide="3">
+        <div class="slide-header">
+          <span class="slide-number">03</span>
+          <h2>Aim & Objectives</h2>
+          <span class="slide-category">Project Goals</span>
+        </div>
+        <div class="slide-content">
+          <div class="aim-hero-card">
+            <div class="aim-tag">PRIMARY PROJECT AIM</div>
+            <h3>To engineer a multi-modal spatial-temporal deep learning framework that reliably detects synthetic video, audio, and document media by combining 2D Fourier frequency domain analysis with sequential temporal anomaly tracking.</h3>
+          </div>
+
+          <div class="objectives-grid">
+            <div class="obj-card">
+              <div class="obj-num">01</div>
+              <div class="obj-icon"><i data-lucide="activity"></i></div>
+              <h4>2D FFT Frequency Analysis</h4>
+              <p>Develop high-pass 2D Fast Fourier Transform feature extraction to isolate generative upsampling grid artifacts invariant to lossy image compression.</p>
+              <div class="obj-status status-done">Phase 1 Complete</div>
+            </div>
+
+            <div class="obj-card">
+              <div class="obj-num">02</div>
+              <div class="obj-icon"><i data-lucide="cpu"></i></div>
+              <h4>Backbone Benchmarking</h4>
+              <p>Perform empirical benchmarking across candidate spatial 2D CNNs (EfficientNet-B0, ResNeXt-50, XceptionNet) for optimal feature representation.</p>
+              <div class="obj-status status-eval">[To Be Benchmarked]</div>
+            </div>
+
+            <div class="obj-card">
+              <div class="obj-num">03</div>
+              <div class="obj-icon"><i data-lucide="git-commit"></i></div>
+              <h4>Temporal Sequence Tracking</h4>
+              <p>Capture inter-frame jitter, blinking anomalies, and expression flicker using recurrent temporal models (Bi-LSTM, Bi-GRU, Temporal Attention).</p>
+              <div class="obj-status status-eval">[To Be Benchmarked]</div>
+            </div>
+
+            <div class="obj-card">
+              <div class="obj-num">04</div>
+              <div class="obj-icon"><i data-lucide="layers"></i></div>
+              <h4>Multi-Modal Pipeline Expansion</h4>
+              <p>Extend the core detection engine to incorporate audio Mel-Spectrogram voice cloning analysis and document tamper verification.</p>
+              <div class="obj-status status-next">Planned for Review 2</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: Introduction & Scope -->
+      <section class="slide" id="slide-4" data-slide="4">
+        <div class="slide-header">
+          <span class="slide-number">04</span>
+          <h2>Introduction & Scope</h2>
+          <span class="slide-category">Problem Landscape & Multi-Modal Domain</span>
+        </div>
+        <div class="slide-content grid-2col-wide">
+          <div class="scope-text-col">
+            <div class="card">
+              <h3><i data-lucide="shield-alert"></i> The Deepfake Threat Landscape</h3>
+              <p>
+                Generative AI tools (GANs, Latent Diffusion Models, Neural Radiance Fields, ElevenLabs Voice Synthesizers) can generate convincing false videos and audio recordings with high fidelity.
+              </p>
+              <ul class="styled-list">
+                <li>Threatens biometric identity verification (KYC facial match).</li>
+                <li>Fueling disinformation, election tampering, and legal evidence fabrication.</li>
+                <li>Traditional RGB facial recognition fails when spatial details are compressed.</li>
+              </ul>
+            </div>
+
+            <div class="card card-scope-box">
+              <h3><i data-lucide="compass"></i> Multi-Modal Detection Scope</h3>
+              <div class="scope-tags-grid">
+                <div class="scope-tag-item">
+                  <i data-lucide="video"></i>
+                  <div>
+                    <strong>Video Forensics</strong>
+                    <span>Face-swapping, facial re-enactment, lip-sync synthesis</span>
+                  </div>
+                </div>
+                <div class="scope-tag-item">
+                  <i data-lucide="mic"></i>
+                  <div>
+                    <strong>Audio Forensics</strong>
+                    <span>Synthetic voice cloning, neural text-to-speech (TTS)</span>
+                  </div>
+                </div>
+                <div class="scope-tag-item">
+                  <i data-lucide="file-text"></i>
+                  <div>
+                    <strong>Document Forensics</strong>
+                    <span>Pixel-level metadata alteration & AI text generation</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="scope-img-col">
+            <div class="img-card-wrapper">
+              <img src="multimodal_detection.jpg" alt="Multi-Modal Forensic Scope Overview" class="responsive-slide-img" />
+              <div class="img-caption">Figure 4.1: Comprehensive Multi-Modal Forensic Analysis Framework across Video, Audio, and Document assets.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: Motivation (Why RGB CNNs Fail) -->
+      <section class="slide" id="slide-5" data-slide="5">
+        <div class="slide-header">
+          <span class="slide-number">05</span>
+          <h2>Motivation: Spatial Compression vs Frequency Domain</h2>
+          <span class="slide-category">Core Theoretical Rationale</span>
+        </div>
+        <div class="slide-content grid-2col-equal">
+          <div class="card fail-card">
+            <div class="card-badge badge-red"><i data-lucide="x-circle"></i> Limitation of RGB CNNs</div>
+            <h3>Why Standard Spatial CNNs Fail</h3>
+            <ul class="styled-list">
+              <li><strong>Lossy Compression Sensitivity:</strong> Social media platforms compress videos (JPEG/H.264). Spatial pixel smoothing erases visual boundary artifacts that RGB CNNs rely on.</li>
+              <li><strong>Overfitting to Specific Generators:</strong> RGB CNNs memorize texture styles of specific training GANs and fail to generalize to novel Diffusion models (Sora, Flux, Midjourney).</li>
+              <li><strong>Single-Frame Vulnerability:</strong> Per-frame spatial classifiers ignore inter-frame temporal continuity, missing temporal jitter, micro-flicker, and voice-lip desynchronization.</li>
+            </ul>
+          </div>
+
+          <div class="card pass-card">
+            <div class="card-badge badge-green"><i data-lucide="check-circle"></i> Our Frequency + Temporal Solution</div>
+            <h3>Why 2D FFT + Sequential Modeling Succeeds</h3>
+            <ul class="styled-list">
+              <li><strong>Generative Transposed Conv Footprint:</strong> All GANs/Diffusion upsamplers rely on transposed convolutions or bilinear interpolations, leaving periodic <strong>checkerboard spikes in 2D FFT magnitude spectrum</strong>.</li>
+              <li><strong>Compression Robustness:</strong> Frequency log-magnitude spectrum preserves periodic structural spikes even under heavy lossy compression.</li>
+              <li><strong>Temporal Tracking:</strong> Recurrent sequence models (LSTM/GRU) continuously evaluate frame transitions to detect dynamic unnatural variations over time.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="motivation-bottom-banner">
+          <div class="banner-icon"><i data-lucide="zap"></i></div>
+          <p>
+            <strong>Key takeaway for Review 1:</strong> By decoupling feature representation into spatial RGB and 2D FFT frequency branches, the network gains multi-scale resilience against compression and adversarial smoothing.
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: System Block Diagram & Overall Architecture Flowchart -->
+      <section class="slide" id="slide-6" data-slide="6">
+        <div class="slide-header">
+          <span class="slide-number">06</span>
+          <h2>System Block Diagram & Overall Pipeline</h2>
+          <span class="slide-category">System Architecture & Flowchart</span>
+        </div>
+        <div class="slide-content">
+          <div class="architecture-diagram-container">
+            <div class="flowchart-grid">
+              
+              <!-- Step 1: Input -->
+              <div class="flow-step step-input">
+                <div class="flow-box">
+                  <div class="flow-icon"><i data-lucide="film"></i></div>
+                  <div class="flow-title">Media Input Stream</div>
+                  <div class="flow-desc">Video Frame Sequence $(N \times C \times H \times W)$ + Audio Track</div>
+                </div>
+                <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+              </div>
+
+              <!-- Step 2: Dual Branch Preprocessing -->
+              <div class="flow-step step-branches">
+                <div class="branch-container">
+                  
+                  <!-- Top Branch: Spatial RGB -->
+                  <div class="sub-branch branch-spatial">
+                    <div class="branch-header"><i data-lucide="image"></i> Branch A: Spatial RGB</div>
+                    <div class="flow-box placeholder-box">
+                      <div class="placeholder-tag">[Candidate Backbone]</div>
+                      <div class="box-name" id="flowSpatialName">EfficientNet / ResNeXt / Xception</div>
+                      <div class="box-sub">2D Spatial Feature Maps ($512d$)</div>
+                    </div>
+                  </div>
+
+                  <div class="branch-connector"><i data-lucide="git-merge"></i> Concatenation</div>
+
+                  <!-- Bottom Branch: 2D FFT Frequency -->
+                  <div class="sub-branch branch-fft">
+                    <div class="branch-header"><i data-lucide="activity"></i> Branch B: 2D FFT Frequency</div>
+                    <div class="flow-box highlight-box">
+                      <div class="box-name">2D FFT + High-Pass Filter</div>
+                      <div class="box-sub">Log Magnitude Spectrum ($256d$)</div>
+                    </div>
+                  </div>
+
+                </div>
+                <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+              </div>
+
+              <!-- Step 3: Fusion & Temporal -->
+              <div class="flow-step step-temporal">
+                <div class="flow-box placeholder-box">
+                  <div class="branch-header"><i data-lucide="clock"></i> Temporal Sequence Modeling</div>
+                  <div class="placeholder-tag">[Candidate RNN / Attention]</div>
+                  <div class="box-name" id="flowTemporalName">Bi-LSTM / Bi-GRU / Temp-Attention</div>
+                  <div class="box-sub">Sequential Feature Aggregation ($T$ frames)</div>
+                </div>
+                <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+              </div>
+
+              <!-- Step 4: Decision Output -->
+              <div class="flow-step step-output">
+                <div class="flow-box output-box">
+                  <div class="flow-icon"><i data-lucide="shield-check"></i></div>
+                  <div class="box-name">Classification Head</div>
+                  <div class="box-sub">Binary Cross-Entropy + Focal Loss</div>
+                  <div class="score-badge">P(Real) vs P(Synthetic)</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="placeholder-selector-bar">
+            <span><i data-lucide="sliders"></i> Interactive Pipeline Simulator (Review 1 Benchmark Preview):</span>
+            <div class="btn-group">
+              <button class="btn-sm active" data-spatial-switch="EfficientNet-B0">EfficientNet-B0</button>
+              <button class="btn-sm" data-spatial-switch="ResNeXt-50">ResNeXt-50</button>
+              <button class="btn-sm" data-spatial-switch="XceptionNet">XceptionNet</button>
+            </div>
+            <span class="divider">|</span>
+            <div class="btn-group">
+              <button class="btn-sm active" data-temporal-switch="Bi-LSTM">Bi-LSTM</button>
+              <button class="btn-sm" data-temporal-switch="Bi-GRU">Bi-GRU</button>
+              <button class="btn-sm" data-temporal-switch="Temporal Attention">Temporal Attention</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: Methodology - Phase 1: Preprocessing & 2D FFT Analysis -->
+      <section class="slide" id="slide-7" data-slide="7">
+        <div class="slide-header">
+          <span class="slide-number">07</span>
+          <h2>Methodology — Phase 1: 2D FFT Frequency Analysis</h2>
+          <span class="slide-category">Mathematical Formulation & Feature Extraction</span>
+        </div>
+        <div class="slide-content grid-2col-wide">
+          <div class="math-col">
+            <div class="card">
+              <h3><i data-lucide="function-square"></i> 2D Discrete Fourier Transform</h3>
+              <p>For an input frame image $f(x,y)$ of dimensions $M \times N$, the spatial image is transformed into the 2D frequency domain $F(u,v)$ via:</p>
+              
+              <div class="math-block" id="math-fft-eq">
+                $$F(u,v) = \sum_{x=0}^{M-1} \sum_{y=0}^{N-1} f(x,y) \cdot e^{-j 2\pi \left(\frac{ux}{M} + \frac{vy}{N}\right)}$$
+              </div>
+
+              <h4>1. Log-Magnitude Spectrum Calculation</h4>
+              <p>To compress dynamic range and shift low frequencies to the center:</p>
+              <div class="math-block" id="math-log-eq">
+                $$S(u,v) = \log\left(1 + \left| \text{FFTShift}\left(F(u,v)\right) \right|\right)$$
+              </div>
+
+              <h4>2. High-Pass Radial Filtering</h4>
+              <p>Isolates high-frequency upsampling grid artifacts by applying a Gaussian radial mask $H(u,v)$:</p>
+              <div class="math-block" id="math-hp-eq">
+                $$H(u,v) = 1 - \exp\left( -\frac{D^2(u,v)}{2 D_0^2} \right)$$
+              </div>
+            </div>
+          </div>
+
+          <div class="viz-col">
+            <div class="card visualizer-card">
+              <h3><i data-lucide="eye"></i> Spectral Artifact Visualization</h3>
+              <div class="img-card-wrapper">
+                <img src="fft_spectrum_diagram.jpg" alt="2D FFT Magnitude Spectrum Diagram" class="responsive-slide-img" />
+                <div class="img-caption">Figure 7.1: Facial landmark tracking vs 2D FFT magnitude spectrum demonstrating generative upsampling spikes.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: Methodology - Phase 2: Dual-Branch Spatial-Temporal Network -->
+      <section class="slide" id="slide-8" data-slide="8">
+        <div class="slide-header">
+          <span class="slide-number">08</span>
+          <h2>Methodology — Phase 2: Candidate Model Benchmarking</h2>
+          <span class="slide-category">Flexible Neural Network Backbones</span>
+        </div>
+        <div class="slide-content">
+          <div class="review-placeholder-hero">
+            <div class="hero-left">
+              <i data-lucide="cpu"></i>
+              <div>
+                <h3>Flexible Architecture Backbone Workbench</h3>
+                <p>Click candidate cards below to compare benchmark metrics and resource trade-offs for Review 1 evaluation.</p>
+              </div>
+            </div>
+            <div class="hero-right">
+              <span class="status-badge-amber"><i data-lucide="clock"></i> Benchmarking In Progress</span>
+            </div>
+          </div>
+
+          <div class="candidate-comparison-grid">
+            
+            <!-- Column 1: Spatial Candidates -->
+            <div class="candidate-column">
+              <h4 class="col-title"><i data-lucide="image"></i> Spatial CNN Backbone Candidates</h4>
+              
+              <div class="candidate-card active" data-model="efficientnet">
+                <div class="cand-header">
+                  <span class="cand-name">EfficientNet-B0</span>
+                  <span class="cand-type">Compound Scaling</span>
+                </div>
+                <p class="cand-desc">Uses MBConv depthwise separable blocks. Lightweight ($5.3M$ params), ultra-fast inference.</p>
+                <div class="cand-stats">
+                  <span>Params: 5.3M</span>
+                  <span>FLOPs: 0.39B</span>
+                  <span>FF++ AUC: 97.4% (Est)</span>
+                </div>
+              </div>
+
+              <div class="candidate-card" data-model="resnext">
+                <div class="cand-header">
+                  <span class="cand-name">ResNeXt-50 (32x4d)</span>
+                  <span class="cand-type">Grouped Convolutions</span>
+                </div>
+                <p class="cand-desc">Multi-branch cardinality expands feature diversity for high-resolution artifact details.</p>
+                <div class="cand-stats">
+                  <span>Params: 25.0M</span>
+                  <span>FLOPs: 4.2B</span>
+                  <span>FF++ AUC: 98.1% (Est)</span>
+                </div>
+              </div>
+
+              <div class="candidate-card" data-model="xception">
+                <div class="cand-header">
+                  <span class="cand-name">XceptionNet</span>
+                  <span class="cand-type">Depthwise Separable</span>
+                </div>
+                <p class="cand-desc">Established baseline for facial forgery detection; strong spatial feature isolation.</p>
+                <div class="cand-stats">
+                  <span>Params: 22.8M</span>
+                  <span>FLOPs: 4.7B</span>
+                  <span>FF++ AUC: 98.5% (Est)</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Column 2: Sequence Modeling Candidates -->
+            <div class="candidate-column">
+              <h4 class="col-title"><i data-lucide="clock"></i> Sequence Modeling Candidates</h4>
+              
+              <div class="candidate-card active" data-model="bilstm">
+                <div class="cand-header">
+                  <span class="cand-name">Bi-LSTM</span>
+                  <span class="cand-type">Bidirectional Recurrent</span>
+                </div>
+                <p class="cand-desc">Evaluates past and future frame states to track subtle facial motion and blinking desync.</p>
+                <div class="cand-stats">
+                  <span>Hidden Dim: 256</span>
+                  <span>Latency: ~12ms</span>
+                  <span>Temporal Focus: High</span>
+                </div>
+              </div>
+
+              <div class="candidate-card" data-model="bigru">
+                <div class="cand-header">
+                  <span class="cand-name">Bi-GRU</span>
+                  <span class="cand-type">Gated Recurrent Unit</span>
+                </div>
+                <p class="cand-desc">30% fewer parameters than LSTM; faster convergence with minimal drop in temporal memory.</p>
+                <div class="cand-stats">
+                  <span>Hidden Dim: 256</span>
+                  <span>Latency: ~8ms</span>
+                  <span>Temporal Focus: Med-High</span>
+                </div>
+              </div>
+
+              <div class="candidate-card" data-model="tempattn">
+                <div class="cand-header">
+                  <span class="cand-name">Temporal Attention</span>
+                  <span class="cand-type">Transformer Self-Attention</span>
+                </div>
+                <p class="cand-desc">Computes pairwise frame attention weights to highlight keyframes with anomaly spikes.</p>
+                <div class="cand-stats">
+                  <span>Heads: 8</span>
+                  <span>Latency: ~15ms</span>
+                  <span>Temporal Focus: Global</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: Methodology - Phase 3: Multi-Modal Expansion Pipeline -->
+      <section class="slide" id="slide-9" data-slide="9">
+        <div class="slide-header">
+          <span class="slide-number">09</span>
+          <h2>Methodology — Phase 3: Multi-Modal Expansion Pipeline</h2>
+          <span class="slide-category">Audio & Document Forensic Integration</span>
+        </div>
+        <div class="slide-content grid-3col">
+          
+          <div class="card mm-card">
+            <div class="mm-icon blue"><i data-lucide="mic"></i></div>
+            <h3>Audio Voice Clone Detection</h3>
+            <div class="mm-step">
+              <strong>1. Time-Frequency STFT:</strong>
+              <p>Convert audio tracks into Mel-Spectrograms & MFCC representations using Librosa.</p>
+            </div>
+            <div class="mm-step">
+              <strong>2. Placeholder Extractor:</strong>
+              <p class="highlight-text"><code>[Mel-Spectrogram + Custom CNN / Wav2Vec2 Placeholder]</code></p>
+            </div>
+            <div class="mm-step">
+              <strong>3. Synthetic Artifacts:</strong>
+              <p>Detect neural vocoder phase inconsistencies and unnatural pitch contours in cloned voice tracks.</p>
+            </div>
+          </div>
+
+          <div class="card mm-card">
+            <div class="mm-icon cyan"><i data-lucide="file-search"></i></div>
+            <h3>Document & Image Forensics</h3>
+            <div class="mm-step">
+              <strong>1. Error Level Analysis (ELA):</strong>
+              <p>Resave document images at known compression levels to highlight modified localized pixel regions.</p>
+            </div>
+            <div class="mm-step">
+              <strong>2. Metadata Fingerprinting:</strong>
+              <p>Extract EXIF camera tags, software signatures, and quantization tables.</p>
+            </div>
+            <div class="mm-step">
+              <strong>3. AI Text Perplexity:</strong>
+              <p>Evaluate prompt burstiness and token entropy for synthetic document text.</p>
+            </div>
+          </div>
+
+          <div class="card mm-card">
+            <div class="mm-icon purple"><i data-lucide="git-pull-request"></i></div>
+            <h3>Unified Fusion Architecture</h3>
+            <div class="mm-step">
+              <strong>Early Feature Fusion:</strong>
+              <p>Concatenate spatial, spectral, and audio embedding vectors before dense classification layers.</p>
+            </div>
+            <div class="mm-step">
+              <strong>Late Decision Fusion:</strong>
+              <p>Weighted ensemble voting across video ($w_v=0.5$), audio ($w_a=0.3$), and document ($w_d=0.2$) branches.</p>
+            </div>
+            <div class="mm-step">
+              <strong>Focal Loss Mining:</strong>
+              <p>Prevents easy authentic samples from overwhelming hard synthetic corner cases.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SLIDE 10: System Specifications & Software Requirements -->
+      <section class="slide" id="slide-10" data-slide="10">
+        <div class="slide-header">
+          <span class="slide-number">10</span>
+          <h2>System Specifications & Software Requirements</h2>
+          <span class="slide-category">Implementation Environment & Datasets</span>
+        </div>
+        <div class="slide-content grid-2col-equal">
+          
+          <div class="card">
+            <h3><i data-lucide="terminal"></i> Software Stack & Libraries</h3>
+            <table class="specs-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Tool / Library</th>
+                  <th>Role in Project</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Framework</strong></td>
+                  <td>PyTorch 2.2+ / Torchvision</td>
+                  <td>Deep learning model construction, GPU acceleration, and autograd.</td>
+                </tr>
+                <tr>
+                  <td><strong>Vision & Math</strong></td>
+                  <td>OpenCV 4.9 / SciPy / NumPy</td>
+                  <td>2D FFT magnitude spectrum calculation, frame extraction, high-pass filtering.</td>
+                </tr>
+                <tr>
+                  <td><strong>Audio Processing</strong></td>
+                  <td>Librosa 0.10 / Torchaudio</td>
+                  <td>STFT conversion, Mel-Spectrogram computation, MFCC audio feature extraction.</td>
+                </tr>
+                <tr>
+                  <td><strong>Metrics & Plotting</strong></td>
+                  <td>Scikit-Learn / Matplotlib</td>
+                  <td>AUC-ROC, Log-Loss, EER evaluation, and confusion matrix visualizer.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="specs-right-col">
+            <div class="card">
+              <h3><i data-lucide="hard-drive"></i> Hardware & Compute Environment</h3>
+              <div class="specs-item-box">
+                <div class="spec-label">Development Platform</div>
+                <div class="spec-val">Google Colab Pro / Local Linux Workstation</div>
+              </div>
+              <div class="specs-item-box">
+                <div class="spec-label">GPU Acceleration</div>
+                <div class="spec-val">NVIDIA RTX 4090 / T4 GPU (16GB–24GB VRAM)</div>
+              </div>
+              <div class="specs-item-box">
+                <div class="spec-label">CUDA Version</div>
+                <div class="spec-val">CUDA 12.1 with cuDNN 8.9</div>
+              </div>
+            </div>
+
+            <div class="card card-accent-blue">
+              <h3><i data-lucide="database"></i> Target Benchmark Datasets</h3>
+              <ul class="styled-list">
+                <li><strong>FaceForensics++ (FF++):</strong> 1,000 original videos, 4,000 deepfakes across 4 manipulation methods (Deepfakes, Face2Face, FaceSwap, NeuralTextures).</li>
+                <li><strong>DeepFake Detection Challenge (DFDC):</strong> Over 100,000 clips with diverse lighting and ethnicities.</li>
+                <li><strong>ASVspoof 2021:</strong> Benchmark dataset for synthetic audio & voice clone evaluation.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SLIDE 11: Applications & Forensic Use Cases -->
+      <section class="slide" id="slide-11" data-slide="11">
+        <div class="slide-header">
+          <span class="slide-number">11</span>
+          <h2>Applications & Forensic Use Cases</h2>
+          <span class="slide-category">Real-World Deployment Impact</span>
+        </div>
+        <div class="slide-content grid-2x2">
+          
+          <div class="usecase-card">
+            <div class="uc-icon"><i data-lucide="newspaper"></i></div>
+            <div class="uc-content">
+              <h3>Newsroom & Journalism Verification</h3>
+              <p>Provides news agencies and fact-checkers with a real-time verification tool to inspect user-generated videos prior to broadcasting.</p>
+              <div class="uc-tag">Media Integrity</div>
+            </div>
+          </div>
+
+          <div class="usecase-card">
+            <div class="uc-icon"><i data-lucide="fingerprint"></i></div>
+            <div class="uc-content">
+              <h3>Biometric KYC Identity Defense</h3>
+              <p>Hardens financial onboarding and remote banking identity verification against face-swapped video injection attacks.</p>
+              <div class="uc-tag">Financial Security</div>
+            </div>
+          </div>
+
+          <div class="usecase-card">
+            <div class="uc-icon"><i data-lucide="scale"></i></div>
+            <div class="uc-content">
+              <h3>Courtroom Digital Forensics</h3>
+              <p>Offers law enforcement and legal experts verifiable mathematical spectral proof of video or audio tampering in court proceedings.</p>
+              <div class="uc-tag">Legal Tech</div>
+            </div>
+          </div>
+
+          <div class="usecase-card">
+            <div class="uc-icon"><i data-lucide="globe-2"></i></div>
+            <div class="uc-content">
+              <h3>Social Media Guardrails API</h3>
+              <p>Scalable cloud API endpoint for social platforms to automatically flag and apply provenance tags to AI-generated content.</p>
+              <div class="uc-tag">Platform Safety</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SLIDE 12: Review Conclusion & Immediate Next Steps -->
+      <section class="slide" id="slide-12" data-slide="12">
+        <div class="slide-header">
+          <span class="slide-number">12</span>
+          <h2>Review 1 Conclusion & Next Steps</h2>
+          <span class="slide-category">Summary & Review 2 Roadmap</span>
+        </div>
+        <div class="slide-content grid-2col-equal">
+          
+          <div class="card card-done">
+            <div class="card-badge badge-green"><i data-lucide="check-circle-2"></i> Completed in Review 1</div>
+            <h3>Review 1 Summary</h3>
+            <ul class="styled-list">
+              <li>✅ Formalized the <strong>2D FFT Frequency + Temporal Deep Learning</strong> theoretical framework.</li>
+              <li>✅ Complete system pipeline architecture designed with modular backbone placeholders.</li>
+              <li>✅ Implemented 2D Discrete Fourier Transform module and high-pass log-magnitude spectrum filter.</li>
+              <li>✅ Hardware & software stack established (PyTorch, OpenCV, Librosa, GPU environment).</li>
+            </ul>
+          </div>
+
+          <div class="card card-next">
+            <div class="card-badge badge-blue"><i data-lucide="arrow-right-circle"></i> Immediate Action Plan for Review 2</div>
+            <h3>Milestone Roadmap for Review 2</h3>
+            
+            <div class="roadmap-timeline">
+              <div class="roadmap-step">
+                <span class="step-num">Step 1</span>
+                <div>
+                  <strong>Dataset Preprocessing:</strong>
+                  <p>Extract and normalize frame sequences from FaceForensics++ & DFDC; build FFT cache.</p>
+                </div>
+              </div>
+
+              <div class="roadmap-step">
+                <span class="step-num">Step 2</span>
+                <div>
+                  <strong>Spatial Backbone Benchmarking:</strong>
+                  <p>Train and compare EfficientNet-B0, ResNeXt-50, and XceptionNet; select top model.</p>
+                </div>
+              </div>
+
+              <div class="roadmap-step">
+                <span class="step-num">Step 3</span>
+                <div>
+                  <strong>Temporal Modeling & Multi-Modal Fusion:</strong>
+                  <p>Evaluate Bi-LSTM vs Bi-GRU; integrate audio Mel-Spectrogram branch.</p>
+                </div>
+              </div>
+
+              <div class="roadmap-step">
+                <span class="step-num">Step 4</span>
+                <div>
+                  <strong>Final Evaluation Metrics:</strong>
+                  <p>Compute AUC-ROC, Equal Error Rate (EER), and prepare live review demonstration.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Navigation Controls Footer -->
+  <footer class="app-footer">
+    <button class="nav-btn" id="btnPrev" title="Previous Slide (Left Arrow / PageUp)">
+      <i data-lucide="chevron-left"></i> Previous
+    </button>
+    
+    <div class="slide-dots" id="slideDots">
+      <!-- Dots populated dynamically by JS -->
+    </div>
+
+    <button class="nav-btn" id="btnNext" title="Next Slide (Right Arrow / Space / PageDown)">
+      Next <i data-lucide="chevron-right"></i>
+    </button>
+  </footer>
+
+  <!-- Speaker Notes Drawer -->
+  <div class="speaker-notes-drawer" id="speakerNotesDrawer">
+    <div class="drawer-header">
+      <span><i data-lucide="message-square"></i> Speaker Talking Points (Review 1 Presenter Guide)</span>
+      <button class="close-btn" id="btnCloseNotes">&times;</button>
+    </div>
+    <div class="drawer-body" id="speakerNotesContent">
+      <!-- Speaker notes populated dynamically -->
+    </div>
+  </div>
+
+  <!-- Slide Overview Grid Modal -->
+  <div class="modal-overlay" id="overviewModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3><i data-lucide="layout-grid"></i> Slide Grid Navigation</h3>
+        <button class="close-btn" id="btnCloseOverview">&times;</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid">
+        <!-- Thumbnails populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
